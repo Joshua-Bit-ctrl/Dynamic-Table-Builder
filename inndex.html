@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Table Builder</title>
+  </head>
+  <body>
+    <h2>Interns</h2>
+    <div id="interns-table"></div>
+
+    <h2>Products</h2>
+    <div id="products-table"></div>
+
+    <script src="renderTable.js"></script>
+    <script>
+      const interns = [
+        { name: "Desmond", role: "Frontend", score: 85 },
+        { name: "Benard", role: "Backend", score: 92 },
+        { name: "Joseph", role: "Design", score: 78 },
+      ];
+
+      const products = [
+        { name: "Laptop", price: 1200, stock: 15 },
+        { name: "Mouse", price: 25, stock: 50 },
+        { name: "Keyboard", price: 75, stock: 30 },
+      ];
+
+      renderTable(interns, "interns-table");
+      renderTable(products, "products-table");
+    </script>
+  </body>
+</html>
